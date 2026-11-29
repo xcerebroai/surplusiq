@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T19:14:14",
-  "total_leads": 43,
-  "total_leads_pre_filter": 37,
+  "generated_at": "2026-11-29T19:29:16",
+  "total_leads": 41,
+  "total_leads_pre_filter": 35,
   "killed_filtered_count": 1,
   "killed_shown_count": 16,
   "below_floor_filtered_count": 0,
@@ -15,20 +15,20 @@
   "confirmed_surplus_count": 9,
   "estimated_surplus_count": 1,
   "apparent_surplus_count": 19,
-  "unverified_count": 14,
+  "unverified_count": 12,
   "killed_count": 0,
   "red_count": 0,
   "pipeline_ready_count": 9,
   "pr_matched_count": 16,
-  "docket_matched_count": 23,
+  "docket_matched_count": 22,
   "by_state": {
     "FL": {
       "leads": 22,
       "surplus": 1122572.4699999997
     },
     "OH": {
-      "leads": 15,
-      "surplus": 614340.2300000001
+      "leads": 13,
+      "surplus": 470240.23
     }
   },
   "by_county": [
@@ -65,14 +65,6 @@
       "top_lead": 92766.0
     },
     {
-      "county_id": "summit-oh",
-      "county_name": "Summit",
-      "state": "OH",
-      "leads": 7,
-      "surplus": 219076.22999999998,
-      "top_lead": 67100.0
-    },
-    {
       "county_id": "duval-fl",
       "county_name": "Duval",
       "state": "FL",
@@ -81,25 +73,25 @@
       "top_lead": 80654.33
     },
     {
+      "county_id": "summit-oh",
+      "county_name": "Summit",
+      "state": "OH",
+      "leads": 6,
+      "surplus": 151976.23,
+      "top_lead": 46120.8
+    },
+    {
       "county_id": "hamilton-oh",
       "county_name": "Hamilton",
       "state": "OH",
       "leads": 1,
       "surplus": 90298.0,
       "top_lead": 90298.0
-    },
-    {
-      "county_id": "franklin-oh",
-      "county_name": "Franklin",
-      "state": "OH",
-      "leads": 1,
-      "surplus": 77000.0,
-      "top_lead": 77000.0
     }
   ],
   "by_score": {
     "A+": 3,
-    "A": 10,
+    "A": 8,
     "B": 12,
     "C": 8
   },
@@ -109,28 +101,27 @@
       "stale": true,
       "uncovered_count": 1
     },
-    "broward-fl": {
-      "last_scraped": "2026-08-17",
-      "stale": true,
-      "uncovered_count": 8
-    },
     "orange-fl": {
-      "last_scraped": "2026-11-28",
+      "last_scraped": "2026-11-29",
       "stale": false,
       "uncovered_count": 0
     },
     "franklin-oh": {
       "last_scraped": "2026-08-11",
       "stale": true,
-      "uncovered_count": 1
+      "uncovered_count": 0
+    },
+    "broward-fl": {
+      "last_scraped": "2026-08-17",
+      "stale": true,
+      "uncovered_count": 8
     }
   },
   "health": {
     "overall": "CRITICAL",
-    "run_date": "2026-11-28",
+    "run_date": "2026-11-29",
     "critical": [
       "broward-fl",
-      "franklin-oh",
       "hamilton-oh"
     ],
     "warn": [],
@@ -145,7 +136,7 @@
       },
       "broward-fl": {
         "status": "CRITICAL",
-        "reason": "local run: last local run 2026-08-17 is 103d old \u2014 past the 28d lead window; local run: 8 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.broward (residential IP, genuine-Chrome bridge)",
+        "reason": "local run: last local run 2026-08-17 is 104d old \u2014 past the 28d lead window; local run: 8 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.broward (residential IP, genuine-Chrome bridge)",
         "chip": {
           "label": "Local run overdue",
           "level": "critical"
@@ -184,11 +175,11 @@
         }
       },
       "franklin-oh": {
-        "status": "CRITICAL",
-        "reason": "local run: last local run 2026-08-11 is 109d old \u2014 past the 28d lead window; local run: 1 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.franklin (residential IP)",
+        "status": "OK",
+        "reason": "healthy",
         "chip": {
-          "label": "Local run overdue",
-          "level": "critical"
+          "label": "Healthy",
+          "level": "ok"
         }
       },
       "montgomery-oh": {
@@ -209,7 +200,7 @@
       },
       "hamilton-oh": {
         "status": "CRITICAL",
-        "reason": "local run: last local run 2026-08-17 is 103d old \u2014 past the 28d lead window; local run: 1 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.hamilton (residential IP, genuine-Chrome bridge)",
+        "reason": "local run: last local run 2026-08-17 is 104d old \u2014 past the 28d lead window; local run: 1 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.hamilton (residential IP, genuine-Chrome bridge)",
         "chip": {
           "label": "Local run overdue",
           "level": "critical"
