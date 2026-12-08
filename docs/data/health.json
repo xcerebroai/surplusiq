@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T00:54:02",
+ "generated_at": "2026-12-08T22:59:53",
  "run_date": "2026-12-08",
  "overall": "CRITICAL",
  "critical": [
@@ -13,17 +13,17 @@
   "miami-dade-fl": {
    "status": "CRITICAL",
    "reasons": [
-    "docket: 9 case(s) attempted, 9 rows, 0 with content (9 retrieval failures)"
+    "docket: 10 case(s) attempted, 10 rows, 0 with content (10 retrieval failures)"
    ],
    "sources": {
     "docket": {
      "source": "docket",
      "kind": "cron",
      "file_present": true,
-     "attempted": 9,
-     "rows": 9,
+     "attempted": 10,
+     "rows": 10,
      "content_rows": 0,
-     "failed_rows": 9,
+     "failed_rows": 10,
      "skipped_rows": 1,
      "content_rate": 0.0,
      "coverage": 0.0,
@@ -33,7 +33,7 @@
      "low_streak": 1,
      "status": "CRITICAL",
      "reasons": [
-      "9 case(s) attempted, 9 rows, 0 with content (9 retrieval failures)"
+      "10 case(s) attempted, 10 rows, 0 with content (10 retrieval failures)"
      ]
     },
     "taxdeed": {
@@ -62,7 +62,7 @@
     "label": "Collapsed",
     "level": "critical"
    },
-   "reason": "docket: 9 case(s) attempted, 9 rows, 0 with content (9 retrieval failures)",
+   "reason": "docket: 10 case(s) attempted, 10 rows, 0 with content (10 retrieval failures)",
    "local_run_county": false
   },
   "broward-fl": {
@@ -151,9 +151,9 @@
      "source": "registry",
      "kind": "cron",
      "file_present": true,
-     "attempted": 11,
-     "rows": 11,
-     "content_rows": 11,
+     "attempted": 12,
+     "rows": 12,
+     "content_rows": 12,
      "failed_rows": 0,
      "skipped_rows": 0,
      "content_rate": 1.0,
@@ -195,16 +195,16 @@
      "source": "docket",
      "kind": "cron",
      "file_present": true,
-     "attempted": 37,
-     "rows": 37,
-     "content_rows": 36,
-     "failed_rows": 1,
+     "attempted": 31,
+     "rows": 31,
+     "content_rows": 31,
+     "failed_rows": 0,
      "skipped_rows": 0,
-     "content_rate": 0.973,
-     "coverage": 0.973,
+     "content_rate": 1.0,
+     "coverage": 1.0,
      "baseline": 0.9714,
      "baseline_runs": 10,
-     "effective_rate": 0.973,
+     "effective_rate": 1.0,
      "low_streak": 0,
      "status": "OK",
      "reasons": [
@@ -257,9 +257,9 @@
      "source": "docket",
      "kind": "cron",
      "file_present": true,
-     "attempted": 4,
-     "rows": 4,
-     "content_rows": 4,
+     "attempted": 12,
+     "rows": 12,
+     "content_rows": 12,
      "failed_rows": 0,
      "skipped_rows": 0,
      "content_rate": 1.0,

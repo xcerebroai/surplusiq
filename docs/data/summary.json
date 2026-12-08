@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-08T00:53:59",
-  "total_leads": 46,
-  "total_leads_pre_filter": 38,
+  "generated_at": "2026-12-08T22:59:50",
+  "total_leads": 45,
+  "total_leads_pre_filter": 37,
   "killed_filtered_count": 0,
-  "killed_shown_count": 20,
+  "killed_shown_count": 17,
   "below_floor_filtered_count": 0,
   "confirmed_retained_count": 8,
   "min_display_surplus": 5000.0,
   "confirmed_surplus_total": 371248.39,
   "estimated_surplus_total": 47056.0,
-  "apparent_surplus_total": 1558430.74,
-  "docket_verified_positive_count": 8,
-  "docket_verified_positive_total": 316200.14999999997,
+  "apparent_surplus_total": 1568943.22,
+  "docket_verified_positive_count": 6,
+  "docket_verified_positive_total": 265340.99,
   "confirmed_surplus_count": 8,
   "estimated_surplus_count": 1,
-  "apparent_surplus_count": 20,
+  "apparent_surplus_count": 19,
   "unverified_count": 17,
   "killed_count": 0,
   "red_count": 0,
   "pipeline_ready_count": 8,
   "pr_matched_count": 17,
-  "docket_matched_count": 15,
+  "docket_matched_count": 13,
   "by_state": {
     "FL": {
-      "leads": 24,
-      "surplus": 1253036.77
+      "leads": 25,
+      "surplus": 1314408.4100000001
     },
     "OH": {
-      "leads": 14,
-      "surplus": 522219.22
+      "leads": 12,
+      "surplus": 505619.22
     }
   },
   "by_county": [
@@ -36,8 +36,8 @@
       "county_id": "miami-dade-fl",
       "county_name": "Miami-Dade",
       "state": "FL",
-      "leads": 5,
-      "surplus": 731418.9099999999,
+      "leads": 6,
+      "surplus": 792790.5499999999,
       "top_lead": 381349.44
     },
     {
@@ -76,8 +76,8 @@
       "county_id": "cuyahoga-oh",
       "county_name": "Cuyahoga",
       "state": "OH",
-      "leads": 5,
-      "surplus": 135200.0,
+      "leads": 3,
+      "surplus": 118600.0,
       "top_lead": 80100.0
     },
     {
@@ -99,30 +99,30 @@
   ],
   "by_score": {
     "A+": 5,
-    "A": 7,
+    "A": 8,
     "B": 11,
-    "C": 11
+    "C": 10
   },
   "local_run_status": {
+    "orange-fl": {
+      "last_scraped": "2026-12-08",
+      "stale": false,
+      "uncovered_count": 0
+    },
     "broward-fl": {
       "last_scraped": "2026-08-17",
       "stale": true,
       "uncovered_count": 9
-    },
-    "hamilton-oh": {
-      "last_scraped": "2026-08-17",
-      "stale": true,
-      "uncovered_count": 2
     },
     "franklin-oh": {
       "last_scraped": "2026-08-11",
       "stale": true,
       "uncovered_count": 1
     },
-    "orange-fl": {
-      "last_scraped": "2026-12-08",
-      "stale": false,
-      "uncovered_count": 0
+    "hamilton-oh": {
+      "last_scraped": "2026-08-17",
+      "stale": true,
+      "uncovered_count": 2
     }
   },
   "health": {
@@ -138,7 +138,7 @@
     "counties": {
       "miami-dade-fl": {
         "status": "CRITICAL",
-        "reason": "docket: 9 case(s) attempted, 9 rows, 0 with content (9 retrieval failures)",
+        "reason": "docket: 10 case(s) attempted, 10 rows, 0 with content (10 retrieval failures)",
         "chip": {
           "label": "Collapsed",
           "level": "critical"
