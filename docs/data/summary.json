@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-10T01:57:10",
+  "generated_at": "2026-12-11T05:29:35",
   "total_leads": 48,
-  "total_leads_pre_filter": 42,
-  "killed_filtered_count": 2,
+  "total_leads_pre_filter": 43,
+  "killed_filtered_count": 3,
   "killed_shown_count": 28,
   "below_floor_filtered_count": 0,
   "confirmed_retained_count": 8,
   "min_display_surplus": 5000.0,
   "confirmed_surplus_total": 371248.39,
-  "estimated_surplus_total": 47056.0,
-  "apparent_surplus_total": 1645057.59,
-  "docket_verified_positive_count": 10,
+  "estimated_surplus_total": 72532.0,
+  "apparent_surplus_total": 1634220.61,
+  "docket_verified_positive_count": 9,
   "docket_verified_positive_total": 341455.36,
   "confirmed_surplus_count": 8,
-  "estimated_surplus_count": 1,
-  "apparent_surplus_count": 22,
+  "estimated_surplus_count": 2,
+  "apparent_surplus_count": 21,
   "unverified_count": 17,
   "killed_count": 0,
   "red_count": 0,
   "pipeline_ready_count": 8,
-  "pr_matched_count": 19,
-  "docket_matched_count": 18,
+  "pr_matched_count": 20,
+  "docket_matched_count": 16,
   "by_state": {
     "FL": {
-      "leads": 26,
-      "surplus": 1314408.4100000001
+      "leads": 27,
+      "surplus": 1551461.6799999997
     },
     "OH": {
       "leads": 16,
@@ -45,8 +45,8 @@
       "county_name": "Orange",
       "state": "FL",
       "leads": 8,
-      "surplus": 272981.03,
-      "top_lead": 187887.81
+      "surplus": 487245.3899999999,
+      "top_lead": 225101.33999999997
     },
     {
       "county_id": "broward-fl",
@@ -103,15 +103,28 @@
       "leads": 3,
       "surplus": 43824.67,
       "top_lead": 33018.490000000005
+    },
+    {
+      "county_id": "lee-fl",
+      "county_name": "Lee",
+      "state": "FL",
+      "leads": 1,
+      "surplus": 22788.91,
+      "top_lead": 22788.91
     }
   ],
   "by_score": {
-    "A+": 6,
+    "A+": 7,
     "A": 10,
     "B": 11,
     "C": 11
   },
   "local_run_status": {
+    "orange-fl": {
+      "last_scraped": "2026-12-11",
+      "stale": false,
+      "uncovered_count": 0
+    },
     "franklin-oh": {
       "last_scraped": "2026-08-11",
       "stale": true,
@@ -122,11 +135,6 @@
       "stale": true,
       "uncovered_count": 2
     },
-    "orange-fl": {
-      "last_scraped": "2026-12-10",
-      "stale": false,
-      "uncovered_count": 0
-    },
     "broward-fl": {
       "last_scraped": "2026-08-17",
       "stale": true,
@@ -135,9 +143,10 @@
   },
   "health": {
     "overall": "CRITICAL",
-    "run_date": "2026-12-10",
+    "run_date": "2026-12-11",
     "critical": [
       "broward-fl",
+      "duval-fl",
       "franklin-oh",
       "hamilton-oh",
       "miami-dade-fl"
@@ -154,18 +163,18 @@
       },
       "broward-fl": {
         "status": "CRITICAL",
-        "reason": "local run: last local run 2026-08-17 is 115d old \u2014 past the 28d lead window; local run: 9 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.broward (residential IP, genuine-Chrome bridge)",
+        "reason": "local run: last local run 2026-08-17 is 116d old \u2014 past the 28d lead window; local run: 9 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.broward (residential IP, genuine-Chrome bridge)",
         "chip": {
           "label": "Local run overdue",
           "level": "critical"
         }
       },
       "duval-fl": {
-        "status": "OK",
-        "reason": "healthy",
+        "status": "CRITICAL",
+        "reason": "docket: 5 case(s) attempted, 5 rows, 0 with content (5 retrieval failures)",
         "chip": {
-          "label": "Healthy",
-          "level": "ok"
+          "label": "Collapsed",
+          "level": "critical"
         }
       },
       "lee-fl": {
@@ -194,7 +203,7 @@
       },
       "franklin-oh": {
         "status": "CRITICAL",
-        "reason": "local run: last local run 2026-08-11 is 121d old \u2014 past the 28d lead window; local run: 1 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.franklin (residential IP)",
+        "reason": "local run: last local run 2026-08-11 is 122d old \u2014 past the 28d lead window; local run: 1 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.franklin (residential IP)",
         "chip": {
           "label": "Local run overdue",
           "level": "critical"
@@ -218,7 +227,7 @@
       },
       "hamilton-oh": {
         "status": "CRITICAL",
-        "reason": "local run: last local run 2026-08-17 is 115d old \u2014 past the 28d lead window; local run: 2 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.hamilton (residential IP, genuine-Chrome bridge)",
+        "reason": "local run: last local run 2026-08-17 is 116d old \u2014 past the 28d lead window; local run: 2 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.hamilton (residential IP, genuine-Chrome bridge)",
         "chip": {
           "label": "Local run overdue",
           "level": "critical"
@@ -282,7 +291,16 @@
       "address": "4361 HUDNALL RD",
       "surplus": 47056.0,
       "money_status": "estimated_surplus",
-      "evidence_level": "docket_reviewed"
+      "evidence_level": "property_enriched"
+    },
+    {
+      "county": "Lee",
+      "state": "FL",
+      "case_number": "25-CA-004334",
+      "address": "3285 PRINCE EDWARD ISLAND CIR",
+      "surplus": 25476.0,
+      "money_status": "estimated_surplus",
+      "evidence_level": "property_enriched"
     }
   ],
   "top_5_apparent_leads": [
