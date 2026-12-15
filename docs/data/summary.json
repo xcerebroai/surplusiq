@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-14T02:56:36",
-  "total_leads": 51,
-  "total_leads_pre_filter": 44,
-  "killed_filtered_count": 1,
-  "killed_shown_count": 21,
+  "generated_at": "2026-12-15T09:05:23",
+  "total_leads": 48,
+  "total_leads_pre_filter": 42,
+  "killed_filtered_count": 2,
+  "killed_shown_count": 18,
   "below_floor_filtered_count": 0,
   "confirmed_retained_count": 8,
   "min_display_surplus": 5000.0,
   "confirmed_surplus_total": 371248.39,
-  "estimated_surplus_total": 72532.0,
-  "apparent_surplus_total": 1978384.51,
-  "docket_verified_positive_count": 13,
-  "docket_verified_positive_total": 460517.92,
+  "estimated_surplus_total": 100753.0,
+  "apparent_surplus_total": 1948037.21,
+  "docket_verified_positive_count": 8,
+  "docket_verified_positive_total": 320425.62,
   "confirmed_surplus_count": 8,
   "estimated_surplus_count": 2,
-  "apparent_surplus_count": 25,
+  "apparent_surplus_count": 22,
   "unverified_count": 16,
   "killed_count": 0,
   "red_count": 0,
   "pipeline_ready_count": 8,
-  "pr_matched_count": 20,
-  "docket_matched_count": 20,
+  "pr_matched_count": 19,
+  "docket_matched_count": 16,
   "by_state": {
     "FL": {
-      "leads": 26,
-      "surplus": 1551461.6799999997
+      "leads": 29,
+      "surplus": 1674866.36
     },
     "OH": {
-      "leads": 18,
-      "surplus": 611719.22
+      "leads": 13,
+      "surplus": 503219.22
     }
   },
   "by_county": [
@@ -36,8 +36,8 @@
       "county_id": "miami-dade-fl",
       "county_name": "Miami-Dade",
       "state": "FL",
-      "leads": 6,
-      "surplus": 792790.5499999999,
+      "leads": 8,
+      "surplus": 902535.5499999999,
       "top_lead": 381349.44
     },
     {
@@ -76,24 +76,16 @@
       "county_id": "cuyahoga-oh",
       "county_name": "Cuyahoga",
       "state": "OH",
-      "leads": 5,
-      "surplus": 135200.0,
-      "top_lead": 80100.0
-    },
-    {
-      "county_id": "montgomery-oh",
-      "county_name": "Montgomery",
-      "state": "OH",
       "leads": 3,
-      "surplus": 91900.0,
-      "top_lead": 74800.0
+      "surplus": 118600.0,
+      "top_lead": 80100.0
     },
     {
       "county_id": "duval-fl",
       "county_name": "Duval",
       "state": "FL",
-      "leads": 3,
-      "surplus": 43824.67,
+      "leads": 4,
+      "surplus": 57484.34999999999,
       "top_lead": 33018.490000000005
     },
     {
@@ -108,13 +100,13 @@
   "by_score": {
     "A+": 7,
     "A": 7,
-    "B": 13,
-    "C": 12
+    "B": 14,
+    "C": 11
   },
   "local_run_status": {
-    "orange-fl": {
-      "last_scraped": "2026-12-14",
-      "stale": false,
+    "franklin-oh": {
+      "last_scraped": "2026-08-11",
+      "stale": true,
       "uncovered_count": 0
     },
     "hamilton-oh": {
@@ -122,20 +114,20 @@
       "stale": true,
       "uncovered_count": 2
     },
+    "orange-fl": {
+      "last_scraped": "2026-12-15",
+      "stale": false,
+      "uncovered_count": 0
+    },
     "broward-fl": {
       "last_scraped": "2026-08-17",
       "stale": true,
       "uncovered_count": 8
-    },
-    "franklin-oh": {
-      "last_scraped": "2026-08-11",
-      "stale": true,
-      "uncovered_count": 0
     }
   },
   "health": {
     "overall": "CRITICAL",
-    "run_date": "2026-12-14",
+    "run_date": "2026-12-15",
     "critical": [
       "broward-fl",
       "hamilton-oh",
@@ -145,7 +137,7 @@
     "counties": {
       "miami-dade-fl": {
         "status": "CRITICAL",
-        "reason": "docket: 11 case(s) attempted, 11 rows, 0 with content (11 retrieval failures)",
+        "reason": "docket: 13 case(s) attempted, 13 rows, 0 with content (13 retrieval failures)",
         "chip": {
           "label": "Collapsed",
           "level": "critical"
@@ -153,7 +145,7 @@
       },
       "broward-fl": {
         "status": "CRITICAL",
-        "reason": "local run: last local run 2026-08-17 is 119d old \u2014 past the 28d lead window; local run: 8 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.broward (residential IP, genuine-Chrome bridge)",
+        "reason": "local run: last local run 2026-08-17 is 120d old \u2014 past the 28d lead window; local run: 8 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.broward (residential IP, genuine-Chrome bridge)",
         "chip": {
           "label": "Local run overdue",
           "level": "critical"
@@ -217,7 +209,7 @@
       },
       "hamilton-oh": {
         "status": "CRITICAL",
-        "reason": "local run: last local run 2026-08-17 is 119d old \u2014 past the 28d lead window; local run: 2 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.hamilton (residential IP, genuine-Chrome bridge)",
+        "reason": "local run: last local run 2026-08-17 is 120d old \u2014 past the 28d lead window; local run: 2 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.hamilton (residential IP, genuine-Chrome bridge)",
         "chip": {
           "label": "Local run overdue",
           "level": "critical"
@@ -275,6 +267,15 @@
   ],
   "top_5_estimated_leads": [
     {
+      "county": "Lee",
+      "state": "FL",
+      "case_number": "25-CA-004334",
+      "address": "3285 PRINCE EDWARD ISLAND CIR",
+      "surplus": 53697.0,
+      "money_status": "estimated_surplus",
+      "evidence_level": "property_enriched"
+    },
+    {
       "county": "Duval",
       "state": "FL",
       "case_number": "16-2025-CA-007749-AXXX-MA",
@@ -282,15 +283,6 @@
       "surplus": 47056.0,
       "money_status": "estimated_surplus",
       "evidence_level": "docket_reviewed"
-    },
-    {
-      "county": "Lee",
-      "state": "FL",
-      "case_number": "25-CA-004334",
-      "address": "3285 PRINCE EDWARD ISLAND CIR",
-      "surplus": 25476.0,
-      "money_status": "estimated_surplus",
-      "evidence_level": "property_enriched"
     }
   ],
   "top_5_apparent_leads": [
