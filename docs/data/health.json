@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T17:22:18",
- "run_date": "2026-12-18",
+ "generated_at": "2026-12-19T16:27:06",
+ "run_date": "2026-12-19",
  "overall": "CRITICAL",
  "critical": [
   "broward-fl",
@@ -30,7 +30,7 @@
      "baseline": 0.0,
      "baseline_runs": 10,
      "effective_rate": 0.0,
-     "low_streak": 10,
+     "low_streak": 11,
      "status": "CRITICAL",
      "reasons": [
       "15 case(s) attempted, 15 rows, 0 with content (15 retrieval failures)"
@@ -68,20 +68,20 @@
   "broward-fl": {
    "status": "CRITICAL",
    "reasons": [
-    "local run: last local run 2026-08-17 is 123d old \u2014 past the 28d lead window",
-    "local run: 7 published lead(s) not covered by the last local run (shown docket-not-verified)",
+    "local run: last local run 2026-08-17 is 124d old \u2014 past the 28d lead window",
+    "local run: 5 published lead(s) not covered by the last local run (shown docket-not-verified)",
     "local run: not a system fault \u2014 needs a manual run: python -m core.dockets.broward (residential IP, genuine-Chrome bridge)"
    ],
    "sources": {},
    "local_run": {
     "last_scraped": "2026-08-17",
-    "age_days": 123,
-    "uncovered_count": 7,
+    "age_days": 124,
+    "uncovered_count": 5,
     "stale": true,
     "status": "CRITICAL",
     "reasons": [
-     "last local run 2026-08-17 is 123d old \u2014 past the 28d lead window",
-     "7 published lead(s) not covered by the last local run (shown docket-not-verified)",
+     "last local run 2026-08-17 is 124d old \u2014 past the 28d lead window",
+     "5 published lead(s) not covered by the last local run (shown docket-not-verified)",
      "not a system fault \u2014 needs a manual run: python -m core.dockets.broward (residential IP, genuine-Chrome bridge)"
     ]
    },
@@ -89,7 +89,7 @@
     "label": "Local run overdue",
     "level": "critical"
    },
-   "reason": "local run: last local run 2026-08-17 is 123d old \u2014 past the 28d lead window; local run: 7 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.broward (residential IP, genuine-Chrome bridge)",
+   "reason": "local run: last local run 2026-08-17 is 124d old \u2014 past the 28d lead window; local run: 5 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.broward (residential IP, genuine-Chrome bridge)",
    "local_run_county": true
   },
   "duval-fl": {
@@ -169,13 +169,13 @@
     }
    },
    "local_run": {
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-19",
     "age_days": 0,
     "uncovered_count": 0,
     "stale": false,
     "status": "OK",
     "reasons": [
-     "covered \u2014 last local run 2026-12-18"
+     "covered \u2014 last local run 2026-12-19"
     ]
    },
    "chip": {
@@ -188,27 +188,27 @@
   "cuyahoga-oh": {
    "status": "CRITICAL",
    "reasons": [
-    "docket: 31 case(s) attempted, 31 rows, 0 with content (31 retrieval failures)"
+    "docket: 35 case(s) attempted, 35 rows, 0 with content (35 retrieval failures)"
    ],
    "sources": {
     "docket": {
      "source": "docket",
      "kind": "cron",
      "file_present": true,
-     "attempted": 31,
-     "rows": 31,
+     "attempted": 35,
+     "rows": 35,
      "content_rows": 0,
-     "failed_rows": 31,
+     "failed_rows": 35,
      "skipped_rows": 0,
      "content_rate": 0.0,
      "coverage": 0.0,
-     "baseline": 0.9726,
+     "baseline": 0.968,
      "baseline_runs": 10,
      "effective_rate": 0.0,
-     "low_streak": 3,
+     "low_streak": 4,
      "status": "CRITICAL",
      "reasons": [
-      "31 case(s) attempted, 31 rows, 0 with content (31 retrieval failures)"
+      "35 case(s) attempted, 35 rows, 0 with content (35 retrieval failures)"
      ]
     }
    },
@@ -217,7 +217,7 @@
     "label": "Collapsed",
     "level": "critical"
    },
-   "reason": "docket: 31 case(s) attempted, 31 rows, 0 with content (31 retrieval failures)",
+   "reason": "docket: 35 case(s) attempted, 35 rows, 0 with content (35 retrieval failures)",
    "local_run_county": false
   },
   "franklin-oh": {
@@ -228,7 +228,7 @@
    "sources": {},
    "local_run": {
     "last_scraped": "2026-08-11",
-    "age_days": 129,
+    "age_days": 130,
     "uncovered_count": 0,
     "stale": true,
     "status": "OK",
@@ -288,9 +288,9 @@
      "source": "docket",
      "kind": "cron",
      "file_present": true,
-     "attempted": 27,
-     "rows": 27,
-     "content_rows": 27,
+     "attempted": 23,
+     "rows": 23,
+     "content_rows": 23,
      "failed_rows": 0,
      "skipped_rows": 0,
      "content_rate": 1.0,
@@ -316,19 +316,19 @@
   "hamilton-oh": {
    "status": "CRITICAL",
    "reasons": [
-    "local run: last local run 2026-08-17 is 123d old \u2014 past the 28d lead window",
+    "local run: last local run 2026-08-17 is 124d old \u2014 past the 28d lead window",
     "local run: 1 published lead(s) not covered by the last local run (shown docket-not-verified)",
     "local run: not a system fault \u2014 needs a manual run: python -m core.dockets.hamilton (residential IP, genuine-Chrome bridge)"
    ],
    "sources": {},
    "local_run": {
     "last_scraped": "2026-08-17",
-    "age_days": 123,
+    "age_days": 124,
     "uncovered_count": 1,
     "stale": true,
     "status": "CRITICAL",
     "reasons": [
-     "last local run 2026-08-17 is 123d old \u2014 past the 28d lead window",
+     "last local run 2026-08-17 is 124d old \u2014 past the 28d lead window",
      "1 published lead(s) not covered by the last local run (shown docket-not-verified)",
      "not a system fault \u2014 needs a manual run: python -m core.dockets.hamilton (residential IP, genuine-Chrome bridge)"
     ]
@@ -337,7 +337,7 @@
     "label": "Local run overdue",
     "level": "critical"
    },
-   "reason": "local run: last local run 2026-08-17 is 123d old \u2014 past the 28d lead window; local run: 1 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.hamilton (residential IP, genuine-Chrome bridge)",
+   "reason": "local run: last local run 2026-08-17 is 124d old \u2014 past the 28d lead window; local run: 1 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.hamilton (residential IP, genuine-Chrome bridge)",
    "local_run_county": true
   }
  },
