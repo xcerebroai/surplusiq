@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:27:03",
+  "generated_at": "2026-12-20T16:42:12",
   "total_leads": 40,
   "total_leads_pre_filter": 38,
   "killed_filtered_count": 5,
@@ -104,11 +104,6 @@
     "C": 10
   },
   "local_run_status": {
-    "orange-fl": {
-      "last_scraped": "2026-12-19",
-      "stale": false,
-      "uncovered_count": 0
-    },
     "franklin-oh": {
       "last_scraped": "2026-08-11",
       "stale": true,
@@ -123,22 +118,28 @@
       "last_scraped": "2026-08-17",
       "stale": true,
       "uncovered_count": 5
+    },
+    "orange-fl": {
+      "last_scraped": "2026-12-19",
+      "stale": false,
+      "uncovered_count": 0
     }
   },
   "health": {
     "overall": "CRITICAL",
-    "run_date": "2026-12-19",
+    "run_date": "2026-12-20",
     "critical": [
       "broward-fl",
       "cuyahoga-oh",
       "hamilton-oh",
-      "miami-dade-fl"
+      "miami-dade-fl",
+      "orange-fl"
     ],
     "warn": [],
     "counties": {
       "miami-dade-fl": {
         "status": "CRITICAL",
-        "reason": "docket: 15 case(s) attempted, 15 rows, 0 with content (15 retrieval failures)",
+        "reason": "docket: 15 case(s) attempted, 15 rows, 0 with content (15 retrieval failures); taxdeed: 3 case(s) attempted, 3 rows, 0 with content (3 retrieval failures)",
         "chip": {
           "label": "Collapsed",
           "level": "critical"
@@ -146,7 +147,7 @@
       },
       "broward-fl": {
         "status": "CRITICAL",
-        "reason": "local run: last local run 2026-08-17 is 124d old \u2014 past the 28d lead window; local run: 5 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.broward (residential IP, genuine-Chrome bridge)",
+        "reason": "local run: last local run 2026-08-17 is 125d old \u2014 past the 28d lead window; local run: 5 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.broward (residential IP, genuine-Chrome bridge)",
         "chip": {
           "label": "Local run overdue",
           "level": "critical"
@@ -169,11 +170,11 @@
         }
       },
       "orange-fl": {
-        "status": "OK",
-        "reason": "healthy",
+        "status": "CRITICAL",
+        "reason": "registry: 12 case(s) attempted, no file written",
         "chip": {
-          "label": "Healthy",
-          "level": "ok"
+          "label": "Collapsed",
+          "level": "critical"
         }
       },
       "cuyahoga-oh": {
@@ -210,7 +211,7 @@
       },
       "hamilton-oh": {
         "status": "CRITICAL",
-        "reason": "local run: last local run 2026-08-17 is 124d old \u2014 past the 28d lead window; local run: 1 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.hamilton (residential IP, genuine-Chrome bridge)",
+        "reason": "local run: last local run 2026-08-17 is 125d old \u2014 past the 28d lead window; local run: 1 published lead(s) not covered by the last local run (shown docket-not-verified); local run: not a system fault \u2014 needs a manual run: python -m core.dockets.hamilton (residential IP, genuine-Chrome bridge)",
         "chip": {
           "label": "Local run overdue",
           "level": "critical"

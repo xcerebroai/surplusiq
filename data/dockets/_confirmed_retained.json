@@ -747,10 +747,10 @@
    "real_surplus_source": "confirmed_surplus",
    "priority_rank": 0,
    "confirmed_retained": false,
-   "confirmed_last_verified": "2026-12-19"
+   "confirmed_last_verified": "2026-12-20"
   },
   "sale_date": "2026-12-03",
   "confirmed_first_seen": "2026-12-19",
-  "last_verified": "2026-12-19"
+  "last_verified": "2026-12-20"
  }
 }
