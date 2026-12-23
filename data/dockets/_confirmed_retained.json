@@ -708,7 +708,7 @@
    "taxdeed_claim_deadline_days": null,
    "registry_status": "distributed",
    "registry_balance": 20135.77,
-   "registry_as_of": "12/21/2026",
+   "registry_as_of": "12/22/2026",
    "registry_hoa_caution": false,
    "sale_date": "2026-12-03",
    "sale_datetime": "Dec 3, 2026 11:13 AM ET",
@@ -719,12 +719,12 @@
    "clerk_manual_search_url": "https://myeclerk.myorangeclerk.com/",
    "requires_manual_docket_verify": false,
    "classification": "green",
-   "classification_reason": "clerk registry: held surplus $20,136 as of 12/21/2026 \u2014 circuit mortgage foreclosure: clean owner surplus",
+   "classification_reason": "clerk registry: held surplus $20,136 as of 12/22/2026 \u2014 circuit mortgage foreclosure: clean owner surplus",
    "prayer_amount": 0.0,
    "true_surplus": 20135.77,
    "debt_source": "orange_registry_balance",
    "kill_signals": [],
-   "proof_of_surplus": "clerk registry: held surplus $20,136 as of 12/21/2026 \u2014 circuit mortgage foreclosure: clean owner surplus",
+   "proof_of_surplus": "clerk registry: held surplus $20,136 as of 12/22/2026 \u2014 circuit mortgage foreclosure: clean owner surplus",
    "competing_filers": [],
    "additional_parties": [],
    "docket_url": "https://myeclerk.myorangeclerk.com/RegistryBalance/Index",
@@ -740,17 +740,17 @@
    "pipeline_ready": true,
    "pr_match": false,
    "local_run_county": true,
-   "docket_last_scraped": "2026-12-22",
+   "docket_last_scraped": "2026-12-23",
    "docket_stale": false,
    "docket_covered": true,
    "best_real_surplus": 20135.77,
    "real_surplus_source": "confirmed_surplus",
    "priority_rank": 0,
    "confirmed_retained": false,
-   "confirmed_last_verified": "2026-12-22"
+   "confirmed_last_verified": "2026-12-23"
   },
   "sale_date": "2026-12-03",
   "confirmed_first_seen": "2026-12-19",
-  "last_verified": "2026-12-22"
+  "last_verified": "2026-12-23"
  }
 }
